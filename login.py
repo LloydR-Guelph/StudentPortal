@@ -1,1 +1,1 @@
-Login successful
+print("Login successful")
